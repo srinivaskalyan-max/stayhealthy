@@ -1,0 +1,4 @@
+Replace these example URLs with your GitHub repository and screenshots folder URLs before submitting.
+
+Repository URL: https://github.com/yourusername/stayhealthy
+Screenshots folder URL: https://github.com/yourusername/stayhealthy/tree/main/screenshots
